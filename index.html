@@ -4,61 +4,181 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>All About Planes</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+        }
+
+        header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            text-align: center;
+            padding: 60px 20px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        header h1 {
+            font-size: 3em;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+        }
+
+        header p {
+            font-size: 1.2em;
+            opacity: 0.9;
+        }
+
+        main {
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        section {
+            background: white;
+            margin-bottom: 30px;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        section:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15);
+        }
+
+        section h2 {
+            color: #667eea;
+            font-size: 2em;
+            margin-bottom: 20px;
+            border-bottom: 3px solid #764ba2;
+            padding-bottom: 10px;
+        }
+
+        section p {
+            font-size: 1.05em;
+            color: #555;
+            margin-bottom: 15px;
+        }
+
+        ul, ol {
+            margin-left: 20px;
+            margin-bottom: 15px;
+        }
+
+        li {
+            margin-bottom: 12px;
+            font-size: 1.05em;
+            color: #555;
+        }
+
+        li strong {
+            color: #667eea;
+        }
+
+        footer {
+            background: rgba(0, 0, 0, 0.8);
+            color: white;
+            text-align: center;
+            padding: 30px 20px;
+            margin-top: 50px;
+        }
+
+        footer p {
+            margin: 5px 0;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 2em;
+            }
+
+            header p {
+                font-size: 1em;
+            }
+
+            section {
+                padding: 25px;
+            }
+
+            section h2 {
+                font-size: 1.5em;
+            }
+
+            main {
+                margin: 20px auto;
+            }
+        }
+    </style>
 </head>
 <body>
     <header>
-        <h1>All About Planes</h1>
+        <h1>✈️ All About Planes</h1>
         <p>Discover the fascinating world of aircraft and aviation.</p>
     </header>
 
-    <section>
-        <h2>What Is a Plane?</h2>
-        <p>A plane, or airplane, is a powered flying vehicle with fixed wings. Planes are designed to carry passengers, cargo, or perform specialized tasks. They fly by generating lift through their wings while engines provide thrust.</p>
-    </section>
+    <main>
+        <section>
+            <h2>What Is a Plane?</h2>
+            <p>A plane, or airplane, is a powered flying vehicle with fixed wings. Planes are designed to carry passengers, cargo, or perform specialized tasks. They fly by generating lift through their wings while engines provide thrust.</p>
+        </section>
 
-    <section>
-        <h2>Types of Planes</h2>
-        <ul>
-            <li><strong>Commercial Airliners</strong> – Large passenger jets that transport people across continents.</li>
-            <li><strong>Private Planes</strong> – Smaller aircraft for personal or business travel.</li>
-            <li><strong>Military Aircraft</strong> – Fighter jets, transport planes, and reconnaissance aircraft.</li>
-            <li><strong>Cargo Planes</strong> – Built to carry freight and goods worldwide.</li>
-            <li><strong>Helicopters</strong> – Vertical takeoff aircraft with rotating blades.</li>
-            <li><strong>Gliders</strong> – Engineless planes that use air currents to stay aloft.</li>
-        </ul>
-    </section>
+        <section>
+            <h2>Types of Planes</h2>
+            <ul>
+                <li><strong>Commercial Airliners</strong> – Large passenger jets that transport people across continents.</li>
+                <li><strong>Private Planes</strong> – Smaller aircraft for personal or business travel.</li>
+                <li><strong>Military Aircraft</strong> – Fighter jets, transport planes, and reconnaissance aircraft.</li>
+                <li><strong>Cargo Planes</strong> – Built to carry freight and goods worldwide.</li>
+                <li><strong>Helicopters</strong> – Vertical takeoff aircraft with rotating blades.</li>
+                <li><strong>Gliders</strong> – Engineless planes that use air currents to stay aloft.</li>
+            </ul>
+        </section>
 
-    <section>
-        <h2>How Planes Work</h2>
-        <p>Planes generate lift through wing design. Air flows faster over the curved top of the wing, creating lower pressure compared to underneath. This pressure difference pulls the plane upward. Jet engines or propellers provide the forward thrust needed for flight.</p>
-    </section>
+        <section>
+            <h2>How Planes Work</h2>
+            <p>Planes generate lift through wing design. Air flows faster over the curved top of the wing, creating lower pressure compared to underneath. This pressure difference pulls the plane upward. Jet engines or propellers provide the forward thrust needed for flight.</p>
+        </section>
 
-    <section>
-        <h2>Aviation History</h2>
-        <p>The Wright Brothers made the first powered flight in 1903, lasting just 12 seconds. Since then, aviation has evolved dramatically from wooden biplanes to modern jets traveling at supersonic speeds. Commercial aviation began in the 1920s and revolutionized global travel.</p>
-    </section>
+        <section>
+            <h2>Aviation History</h2>
+            <p>The Wright Brothers made the first powered flight in 1903, lasting just 12 seconds. Since then, aviation has evolved dramatically from wooden biplanes to modern jets traveling at supersonic speeds. Commercial aviation began in the 1920s and revolutionized global travel.</p>
+        </section>
 
-    <section>
-        <h2>Interesting Facts About Planes</h2>
-        <ol>
-            <li>Modern commercial jets cruise at altitudes above 35,000 feet.</li>
-            <li>Planes can travel at speeds exceeding 500 miles per hour.</li>
-            <li>The Concorde was the first supersonic passenger jet, flying twice the speed of sound.</li>
-            <li>Millions of people fly every day, making air travel incredibly safe.</li>
-            <li>Airplanes are built with materials like aluminum and carbon fiber composites.</li>
-            <li>The largest passenger plane is the Airbus A380, carrying up to 853 passengers.</li>
-        </ol>
-    </section>
+        <section>
+            <h2>Interesting Facts About Planes</h2>
+            <ol>
+                <li>Modern commercial jets cruise at altitudes above 35,000 feet.</li>
+                <li>Planes can travel at speeds exceeding 500 miles per hour.</li>
+                <li>The Concorde was the first supersonic passenger jet, flying twice the speed of sound.</li>
+                <li>Millions of people fly every day, making air travel incredibly safe.</li>
+                <li>Airplanes are built with materials like aluminum and carbon fiber composites.</li>
+                <li>The largest passenger plane is the Airbus A380, carrying up to 853 passengers.</li>
+            </ol>
+        </section>
 
-    <section>
-        <h2>Famous Planes</h2>
-        <ul>
-            <li><strong>Boeing 747</strong> – The "Queen of the Skies" revolutionized long-haul travel.</li>
-            <li><strong>Airbus A380</strong> – The world's largest passenger airliner.</li>
-            <li><strong>Concorde</strong> – First supersonic passenger jet.</li>
-            <li><strong>Wright Flyer</strong> – The first powered aircraft.</li>
-        </ul>
-    </section>
+        <section>
+            <h2>Famous Planes</h2>
+            <ul>
+                <li><strong>Boeing 747</strong> – The "Queen of the Skies" revolutionized long-haul travel.</li>
+                <li><strong>Airbus A380</strong> – The world's largest passenger airliner.</li>
+                <li><strong>Concorde</strong> – First supersonic passenger jet.</li>
+                <li><strong>Wright Flyer</strong> – The first powered aircraft.</li>
+            </ul>
+        </section>
+    </main>
 
     <footer>
         <p>Planes continue to connect the world, making it smaller and more accessible every day.</p>
